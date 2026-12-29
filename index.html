@@ -50,7 +50,14 @@ src="https://www.facebook.com/tr?id=1662340675641096&ev=PageView&noscript=1"
 <body>
 
   <!-- TOP BAR -->
-  <div class="topbar">&#11088; DESCONTO EXCLUSIVO &bull; 19 DE DEZEMBRO DE 2026</div>
+  <div class="topbar">&#11088; DESCONTO EXCLUSIVO &bull; <span id="data-hoje"></span></div>
+  <script>
+    (function(){
+      var meses=['JANEIRO','FEVEREIRO','MARÇO','ABRIL','MAIO','JUNHO','JULHO','AGOSTO','SETEMBRO','OUTUBRO','NOVEMBRO','DEZEMBRO'];
+      var d=new Date();
+      document.getElementById('data-hoje').textContent=d.getDate()+' DE '+meses[d.getMonth()]+' DE '+d.getFullYear();
+    })();
+  </script>
 
   <!-- HERO -->
   <section class="hero">
